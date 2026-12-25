@@ -54,3 +54,7 @@ The answer model defaults to `claude-sonnet-5-6` (override with `SHELF_ANSWER_MO
   renders Markdown to plain text, which removes the heading markers.
 - Some PDFs printed from Chrome map glyphs such as `(` to U+0000. Those NUL
   characters are removed at ingest.
+
+## Licence
+
+MIT. See [LICENSE](LICENSE).

@@ -3,6 +3,8 @@ name = "shelf-rag"
 version = "0.1.0"
 description = "Ask questions of your own PDFs, Markdown, HTML and text files, with cited answers."
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.10"
 dependencies = [
     "haystack-ai>=3.6",
