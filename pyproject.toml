@@ -1,0 +1,27 @@
+[project]
+name = "shelf-rag"
+version = "0.1.0"
+description = "Ask questions of your own PDFs, Markdown, HTML and text files, with cited answers."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "haystack-ai>=3.6",
+    "fastembed-haystack>=3.0",
+    "anthropic-haystack>=8.2",
+    "pypdf>=7",
+    "trafilatura>=2",
+    "nltk>=3.9.1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+shelf = "shelf_rag.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
